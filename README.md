@@ -1,14 +1,25 @@
 # Salut, moi c'est Serigne Ba 👋
 
-**Développeur full stack (React, TypeScript, Java/Spring, PostgreSQL), ingénieur télécoms de formation, basé à Dakar.**
+**Ingénieur systèmes et support applicatif · Développeur full stack · Dakar, Sénégal**
 
-Je construis des applications web utiles pour des gens réels au Sénégal : une plateforme d'emploi agricole, une application de gestion de cotisations payées par Wave, et un service de vente de récoltes par WhatsApp. Je viens de quatre ans d'infrastructure et de support applicatif chez un opérateur télécom, ce qui me donne de bons réflexes sur la fiabilité, la sécurité et le déploiement.
+Depuis 2022, j'assure le support N1/N2 des applications métier d'un opérateur télécom Tier-1 et j'administre les serveurs qui les font tourner. Ce métier m'a appris à diagnostiquer vite, à garder un service debout et à expliquer simplement ce qui se passe. À côté, je développe et je mets en production mes propres applications web, de la base de données jusqu'au déploiement. Les deux se nourrissent : je code en pensant à celui qui devra le supporter, et je supporte en comprenant le code.
 
-> 🇬🇧 *Full stack developer based in Dakar, Senegal. I build web apps with React, TypeScript, Java/Spring and PostgreSQL, ship them myself (Docker, Netlify, Cloudflare, Render) and care about security and clear documentation. Open to remote roles.*
+> 🇬🇧 *Systems & application support engineer and full stack developer based in Dakar, Senegal. 4 years of L1/L2 support and Linux administration for a Tier-1 telecom operator, plus web apps I build and ship myself (React, TypeScript, Java/Spring, PostgreSQL, Docker). Open to remote roles.*
 
 ---
 
-## 🚧 Ce sur quoi je travaille en ce moment
+## 🧰 Support applicatif et systèmes
+
+- **Support N1/N2** des applications métier d'un opérateur Tier-1 (assurance, centre d'appels, gestion de la fidélité) : qualification, diagnostic, suivi dans ServiceNow jusqu'à la clôture, escalade N3 au fournisseur avec un dossier complet
+- **Analyse de causes racines et post-mortems**, rédaction des procédures et de la documentation technique
+- **Administration Linux** (RedHat, CentOS, Ubuntu) et Windows Server : patching, suivi des vulnérabilités, requêtes SQL sur Oracle pour diagnostiquer les anomalies
+- **Automatisation** (Bash, Python, PowerShell, Ansible, Terraform) : 60 % d'interventions manuelles en moins
+- **Supervision** (Zabbix, Nagios, ELK) et alertes proactives : 45 % d'incidents récurrents en moins
+- **Suivi de la qualité de service** avec des tableaux de bord Power BI
+
+---
+
+## 🚧 Mes projets de développement en cours
 
 ### 🌾 Agro Job Afrique : plateforme d'emploi et de services agricoles
 Une plateforme qui met en relation travailleurs agricoles, exploitants, GIE, prestataires et conseillers (6 profils), avec annonces, messagerie et tableau de bord administrateur.
@@ -41,17 +52,20 @@ Un service qui aide les producteurs à publier leurs récoltes par message ou vo
 
 ---
 
-## 🛠️ Ma boîte à outils
+## 🛠️ Mes outils
 
-**Front** : HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS
-**Back** : Java / Spring Boot, Python / FastAPI, TypeScript côté serveur (Supabase Edge Functions), API REST, WebSocket, JWT
-**Bases de données** : PostgreSQL, Supabase, Redis, Oracle (SQL)
-**Déploiement et ops** : Docker, GitHub Actions, Netlify, Render, Cloudflare, AWS, Linux, Bash, Ansible, Terraform
-**Intégrations** : Wave, WhatsApp Cloud API
+- **Support et ITSM** : ServiceNow, Jira, ITIL 4, Incident et Problem Management, Power BI
+- **Systèmes et réseaux** : Linux (RedHat, CentOS, Ubuntu), Windows Server, Active Directory, VMware, TCP/IP, VPN, Firewall
+- **Supervision et automatisation** : Zabbix, Nagios, ELK, Bash, Python, PowerShell, Ansible, Terraform
+- **Front** : HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS
+- **Back** : Java / Spring Boot, Python / FastAPI, TypeScript côté serveur (Supabase Edge Functions), API REST, WebSocket, JWT
+- **Bases de données** : PostgreSQL, Oracle (SQL), Supabase, Redis
+- **Cloud et déploiement** : AWS, Docker, GitHub Actions, Netlify, Render, Cloudflare
+- **Intégrations** : Wave, WhatsApp Cloud API
 
 ## 💼 Mon parcours en bref
 
-- **Ingénieur infrastructure et support applicatif**, ATOS Sénégal, projet pour un opérateur télécom Tier-1 (depuis 2022) : Linux, SQL, automatisation, supervision, gestion des incidents
+- **Ingénieur systèmes et support applicatif**, ATOS Sénégal, projet pour un opérateur télécom Tier-1 (depuis 2022) : Linux, SQL, automatisation, supervision, gestion des incidents
 - **Coordinateur digital**, association FJD (depuis 2024) : projets numériques et formation aux outils digitaux
 - **Diplôme d'ingénieur** en technologies de l'information et des télécommunications, ESP / UCAD (2021)
 - **Certifications** : AWS Cloud Practitioner, ITIL 4 Foundation, Kubernetes Essentials
